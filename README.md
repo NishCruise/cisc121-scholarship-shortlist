@@ -1,6 +1,6 @@
 # Scholarship Shortlist — Merge Sort Visualizer
 
-**Live Demo:** [Open on Hugging Face Spaces](PASTE-YOUR-LINK-HERE)
+**Live Demo:** [Open Live App on Render](https://scholarship-shortlist-visualizer.onrender.com)
 
 ---
 
